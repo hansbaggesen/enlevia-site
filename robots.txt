@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /scripts/
+Disallow: /structured-data/
+Disallow: /*.md$
+
+Sitemap: https://www.enlevia.com/sitemap.xml

@@ -10,6 +10,13 @@ Static HTML website for **Enlevia** ([www.enlevia.com](https://www.enlevia.com))
 
 This is a GitHub Pages site. Pushing to `main` publishes to [www.enlevia.com](https://www.enlevia.com) (configured via `CNAME`). There is no build step.
 
+## Search engines (SEO)
+
+- `sitemap.xml` lists every public page. When adding/removing a page or article, update it (and `<lastmod>`).
+- `robots.txt` points to the sitemap. `_config.yml` excludes repo-only files (`*.md`, `scripts/`, `structured-data/`) from GitHub Pages.
+- Every page needs a unique `<title>`, meta description, and a canonical URL that returns 200.
+- Blog articles carry a `BlogPosting` JSON-LD block in `<head>`; copy it when creating a new article.
+
 ## Updating Structured Data (JSON-LD)
 
 The canonical JSON-LD for `index.html` is maintained in `structured-data/enlevia.schema.json`. After editing it, sync it into `index.html` using:

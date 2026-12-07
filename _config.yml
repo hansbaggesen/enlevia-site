@@ -1,0 +1,8 @@
+# GitHub Pages: filer der ikke skal publiceres
+exclude:
+  - CLAUDE.md
+  - AGENTS.md
+  - README.md
+  - scripts
+  - structured-data
+  - Mess
