@@ -1,0 +1,199 @@
+﻿<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Real-time Operating Model: første prototype | Enlevia</title>
+  <meta name="description" content="Fra idé til en organisation, man kan stille spørgsmål til. En første prototype af en Real-time Operating Model." />
+  <meta name="robots" content="index,follow" />
+
+  <link rel="canonical" href="https://www.enlevia.com/blog/real-time-operating-model-prototype.html" />
+
+  <meta property="og:title" content="Real-time Operating Model: første prototype | Enlevia" />
+  <meta property="og:description" content="Fra idé til en organisation, man kan stille spørgsmål til. En første prototype af en Real-time Operating Model." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://www.enlevia.com/blog/real-time-operating-model-prototype.html" />
+
+  <link rel="icon" href="/favicon.ico" />
+  <link rel="stylesheet" href="/css/main.css">
+  <link rel="stylesheet" href="/css/style-v2.css">
+  <style>
+.post-hero {
+      padding: 72px 0 40px;
+      border-bottom: 1px solid var(--border, #e8e4dc);
+    }
+
+    .post-hero h1 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 600;
+      margin-bottom: 16px;
+      color: var(--text-primary, #1a1a1a);
+    }
+
+    .post-hero .lead {
+      color: var(--text-secondary, #666);
+      max-width: 60ch;
+    }
+
+    .post-body {
+      padding: 48px 0 72px;
+      max-width: 68ch;
+    }
+
+    .post-body p {
+      margin-bottom: 1.2rem;
+      line-height: 1.8;
+      color: var(--text-primary, #1a1a1a);
+    }
+
+    .post-body p:last-child {
+      margin-bottom: 0;
+    }
+
+    .post-cta {
+      padding: 40px 0 80px;
+      border-top: 1px solid var(--border, #e8e4dc);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .post-cta p {
+      color: var(--text-secondary, #666);
+      max-width: 48ch;
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 600px) {
+      .post-nav {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+      }
+    }
+
+    .post-body h2 {
+      margin-top: 2.5rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .post-body h3 {
+      margin-top: 2rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .post-body ul {
+      margin: 0 0 1.2rem 1.5rem;
+    }
+
+    .post-body ul li {
+      margin-bottom: 0.4rem;
+      line-height: 1.7;
+    }
+
+    .post-body blockquote {
+      border-left: 3px solid var(--accent-primary, #2D5F63);
+      padding: 0.75rem 1.25rem;
+      margin: 1.5rem 0;
+      background: var(--bg-accent, #F7F5F2);
+      border-radius: 0 8px 8px 0;
+      color: var(--text-secondary, #525252);
+      font-style: italic;
+    }
+
+    .post-body blockquote p {
+      margin-bottom: 0.5rem;
+    }
+
+    .post-body blockquote p:last-child {
+      margin-bottom: 0;
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Real-time Operating Model: første prototype",
+    "description": "Fra idé til en organisation, man kan stille spørgsmål til. En første prototype af en Real-time Operating Model.",
+    "inLanguage": "da",
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18",
+    "mainEntityOfPage": "https://www.enlevia.com/blog/real-time-operating-model-prototype.html",
+    "url": "https://www.enlevia.com/blog/real-time-operating-model-prototype.html",
+    "author": {
+      "@type": "Person",
+      "name": "Hans Baggesen",
+      "url": "https://www.enlevia.com/profile.html"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Enlevia",
+      "url": "https://www.enlevia.com/"
+    }
+  }
+  </script>
+</head>
+
+<body>
+<nav>
+  <a class="nav-logo" href="/">Enlevia</a>
+  <button type="button" class="nav-toggle" aria-label="Åbn menu" aria-expanded="false" aria-controls="nav-links">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="/">Vores service</a></li>
+    <li><a href="/blog.html" class="active">Indsigter</a></li>
+    <li><a href="/profile.html">Om Enlevia</a></li>
+    <li><a href="/priser.html">Priser</a></li>
+    <li><a href="/#kontakt">Kontakt os</a></li>
+  </ul>
+</nav>
+
+<div class="container">
+
+
+  <header class="post-hero">
+    <div class="eyebrow">Indsigter</div>
+    <h1>Real-time Operating Model: første prototype</h1>
+    <p class="lead">Fra idé til en organisation, man kan stille spørgsmål til</p>
+  </header>
+
+  <main>
+    <article class="post-body">
+      <p>I den første artikel om <a href="/blog/real-time-operating-model.html">Real-time Operating Model</a> skrev jeg, at de fleste operating models er snapshots. Jeg spurgte, hvad der ville ske, hvis man i stedet kunne stille organisationen spørgsmål.</p>
+      <p>Nu har jeg bygget en første prototype for at finde ud af det.</p>
+      <p>Udgangspunktet er enkelt. En organisation efterlader hele tiden spor: referater, beslutninger, stillingsopslag, årsrapporter, ændringer i kode. Hver for sig siger sporene ikke ret meget. Sat sammen begynder de at tegne et billede af, hvem der gør hvad, hvem der bestemmer, og hvem der afhænger af hvem.</p>
+      <p>Prototypen samler sporene og gør dem tilgængelige for den AI, man i forvejen arbejder med. Hver oplysning har en kilde, så man altid kan se, hvor den kommer fra. Den bruger kun offentligt tilgængelige kilder, og den er bygget, så en organisation selv kan vælge, hvilke datakilder den skal hente fra.</p>
+      <p>Hvordan det skal se ud, bestemmer du selv, når du taler med din AI. Det kan være et netværk, der viser, hvem der hænger sammen med hvem, eller en klassisk operating model-rapport i konsulentstil. Det kan også være et enkelt svar på et spørgsmål. Hvilke teams arbejder på det her mål? Hvem afhænger af det her team? Hvad er der sket siden sidste måned?</p>
+      <p>Jeg har afprøvet den på to meget forskellige organisationer: <a href="/blog/halsnaes-kommune-som-aktoer-netvaerk.html">Halsnæs Kommune</a> og open source-projektet <a href="/blog/RTOM_actor_network.html">Kubernetes</a>. I kommunen er det udvalg og enheder. I Kubernetes er det frivillige grupper, der koordinerer gennem kode. Selve prototypen er den samme. Det eneste, der skifter, er en lille oversætter for hvert domæne.</p>
+      <p>Det er interessant at se forskellen på det, et team siger, og det, det gør. Beskrivelsen siger én ting. Arbejdet viser noget andet. Det er sjældent en fejl. Organisationer skal leve op til krav, der trækker i hver sin retning. Nils Brunsson har vist, at de ofte løser det ved at møde nogle krav med ord og andre med handling. Forskellen kan også være et tegn på, at organisationen har flyttet sig, uden at beskrivelsen er fulgt med.</p>
+      <p>Prototypen har også sine grænser. Den ser kun det, den får adgang til. Den gemmer ingen navne på personer. Og den ved intet om alt det, der sker i gangene og aldrig bliver skrevet ned. Den kan pege på, hvor det er værd at kigge. Selve samtalen skal stadig foregå mellem mennesker.</p>
+      <p>Organisationsdiagrammet er allerede blevet lidt mindre interessant.</p>
+    </article>
+
+    <div class="post-cta">
+      <p>
+        Vil I dr&oslash;fte en konkret udfordring? Tag en uforpligtende snak.
+      </p>
+      <a class="btn btn-primary"
+         href="mailto:info@enlevia.com?subject=Henvendelse%20fra%20Enlevia%20blog&body=Hej%20Hans,%0D%0A%0D%0A"
+         aria-label="Send e-mail til Enlevia">
+        Kontakt Hans
+      </a>
+    </div>
+  </main>
+
+</div>
+
+<footer>
+  <a class="logo" href="/">Enlevia</a>
+  <p>&copy; <span id="year"></span> Enlevia</p>
+</footer>
+
+<script src="/js/main.js" defer></script>
+</body>
+</html>
