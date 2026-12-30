@@ -16,6 +16,7 @@ This is a GitHub Pages site. Pushing to `main` publishes to [www.enlevia.com](ht
 - `robots.txt` points to the sitemap. `_config.yml` excludes repo-only files (`*.md`, `scripts/`, `structured-data/`) from GitHub Pages.
 - Every page needs a unique `<title>`, meta description, and a canonical URL that returns 200.
 - Blog articles carry a `BlogPosting` JSON-LD block in `<head>`; copy it when creating a new article.
+- Each blog article has a share image (`og:image`, 1200x627) at `img/og/<slug>.png`, used by LinkedIn link cards. For a new article: add `og:title`, run `python scripts/make-og-images.py` (renders from `og:title` with fonts in `scripts/fonts/`), then copy the `og:image*` / `twitter:card` meta tags and the JSON-LD `"image"` line from an existing article.
 
 ## Updating Structured Data (JSON-LD)
 
